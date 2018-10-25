@@ -9,7 +9,7 @@ The default retention period is 15 days.
 
 For example, if we are interested in storing all pod metrics in a Kubernetes cluster that runs ten pods, in which each has an average of two containers. For each pod, metrics about individual containers are being recorded. There are forty-six such metrics. By default, Prometheus crawls samples every minute.
 
-Therefore, the required disk capacity to store all pod metrics for a 15 day period is:
+Therefore, the required disk capacity to store all pod metrics for a fifteen day period is:
 
 ```
 Retention Period in seconds = 12,960,000 (15 days)
