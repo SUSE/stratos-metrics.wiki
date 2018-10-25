@@ -1,5 +1,3 @@
-# Metrics Prometheus Storage considerations
-
 Prometheus stores data in flat files, which are compacted every two hours. On average, every sample takes 1-2 bytes (https://prometheus.io/docs/prometheus/latest/storage/#operational-aspects), and the following formula helps plan storage capacity for Prometheus:
 ```
 needed_disk_space = retention_time_seconds * ingested_samples_per_second * bytes_per_sample
