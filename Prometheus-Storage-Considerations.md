@@ -13,11 +13,11 @@ Therefore, the required disk capacity to store all pod metrics for a 15 day peri
 
 ```
 Retention Period in seconds = 12,960,000 (15 days)
-Ingested Samples for Second = 46
+Ingested Samples per second = 0.77 (46 time series / 60)
 Bytes per sample = 2
 Total Containers = 20 (10 pods * 2 containers)
 
-Required Disk Space for Pod metrics = 23 GB
+Required Disk Space for Pod metrics = 19 MB
 ```
 
 To optimise storage for Prometheus, two strategies can be adopted:
